@@ -45,7 +45,7 @@ Devadharshini S
 ## Dashboard Screenshots
 
 ### Page 1 – Student Placement Analysis
-![Dashboard Page 1](Dashboard_Page1.png)
+![Dashboard Page 1](./Dashboard_Page1.PNG)
 
 ### Page 2 – Student Placement Insights
-![Dashboard Page 2](Dashboard_Page2.png)
+![Dashboard Page 2](./Dashboard_Page2.PNG)
