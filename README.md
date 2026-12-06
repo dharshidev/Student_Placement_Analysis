@@ -40,3 +40,12 @@ To analyze student placement trends and present meaningful insights through an i
 
 ## Author
 Devadharshini S
+
+
+## Dashboard Screenshots
+
+### Page 1 – Student Placement Analysis
+![Dashboard Page 1](Dashboard_Page1.png)
+
+### Page 2 – Student Placement Insights
+![Dashboard Page 2](Dashboard_Page2.png)
